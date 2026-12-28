@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "1f11f490ad0bb80f3d95f87802fa72c0781ddcfbb66fad4864865553d3ed6a6a",
-      "source": {
-        "revision": "5576b189bff77aa1343d5172a38d4209272a0595",
-        "path": "README.md",
-        "sha256": "0e3c9fc194aa6ad5a46449a4ecaa28504852a76291a16a78779d92d4729beb73",
-        "authors": [
-          "Mykhailo Hontarenko",
-          "Karol Życzkowski"
-        ],
-        "locator": "Section 8, page 21, final paragraph on that page, question on the specific local unitary class",
-        "prior_credit": "Rather gives examples using biunimodular vectors. Bruzda and Życzkowski construct two-unitary complex Hadamard matrices. Gross and Goedicke treat doubly perfect sequences. Hontarenko and Życzkowski supply the exact real tensor. Pandya compares local invariants. The later preparation studies examine restricted couplings and circuits."
-      },
       "reading": {
         "en": {
           "statement": "Can the real four-party state $\\psi_{96}$ of Hontarenko and Życzkowski be made flat by local unitaries? More precisely, do there exist $A,B,C,D\\in U(6)$ such that all $1296$ coefficients of $(A\\otimes B\\otimes C\\otimes D)\\psi_{96}$ in the standard product basis have modulus $1/36$?",
@@ -36,7 +23,44 @@
           "title": "局部选基能否使 Hontarenko 和 Życzkowski 的四骰子态等模",
           "value": "对这个指定的纠缠态，四位观察者能否各自选取局部测量基，使全部联合结果等概率出现？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Four identity matrices satisfy unitarity but the all-zero index then has zero amplitude, while the index zero zero one two has scaled amplitude the positive square root of two. The zero matrix fails the diagonal Gram condition. A sparse representative does not exclude a flat one.",
+        "correspondence": {
+          "conclusion": "A flat normalized vector of length 1296 has amplitudes of modulus one over thirty-six. Multiplication by twelve gives modulus one third, so nine times the squared norm of every scaled output must be one.",
+          "correspondence": "Any flat local representative supplies the four matrices satisfying these equations. Conversely the summed entries divided by twelve are the amplitudes of the transformed state, and the equations give the required common modulus. A global phase changes no modulus. Permuting the four factors preserves flatness and can be undone by relabeling the four gates.",
+          "definitions": "The entries in Table 2 are twelve times the normalized amplitudes. Each listed tuple gives four input indices and one signed coefficient. The sparse sum gives zero contribution from every unlisted input. Multiplying the four matrix entries implements the ket action in equation 22.",
+          "hypotheses": "Each matrix is square and has identity column Gram matrix, which is equivalent to complex unitarity. The four choices precede every output index. Since the input is absolutely maximally entangled by Proposition 4, every local image has the same property. Each reduced state is conjugated by a unitary on its retained parties.",
+          "reviewer": "site-review-r5ZtbyaABysZtDyHkii7oKtqsH4EXGjJm0O9iEdzgjM",
+          "scope": "Independent complex unitaries are unrestricted. No phase alphabet, reality condition on the gates or circuit construction is required. Minimizing support and lifting fractional arrays are separate questions.",
+          "source_statement": "The question fixes the real state in Table 2 and asks about the existence of a flat state in its local unitary orbit."
+        },
+        "dependencies": "Mathlib supplies complex arithmetic and conjugation, real square roots and finite sums. The list and the matrix constraints are explicit. The proposition assumes no classification, numerical tolerance or result about this orbit.",
+        "domains": "All input and output indices run independently from zero to five. The square root is the positive real square root embedded in the complex numbers. The squared norm is real.",
+        "evidence": {
+          "audit_sha256": "f67d1a48ea6cfb9cda3d819b38f16edef990a18fcecd3a44d34840d7c48b9180",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5c69834173839321ee5c248d11f4c58569823938c77428f5c07537ad06d5b504"
+        },
+        "nonvacuity": "The list has ninety-six distinct index tuples. Forty-eight entries have squared modulus one and forty-eight have squared modulus two. The sum is one hundred forty-four, giving a unit vector upon division by twelve. The identity tuple gives a valid choice of local bases for the search.",
+        "preparer": "site-publication-5576b189bff77aa1343d5172a38d4209272a0595",
+        "reviewer": "site-review-r5ZtbyaABysZtDyHkii7oKtqsH4EXGjJm0O9iEdzgjM",
+        "source_sha256": "0e3c9fc194aa6ad5a46449a4ecaa28504852a76291a16a78779d92d4729beb73",
+        "target_digest": "1f11f490ad0bb80f3d95f87802fa72c0781ddcfbb66fad4864865553d3ed6a6a"
+      },
+      "source": {
+        "authors": [
+          "Mykhailo Hontarenko",
+          "Karol Życzkowski"
+        ],
+        "locator": "Section 8, page 21, final paragraph on that page, question on the specific local unitary class",
+        "path": "README.md",
+        "prior_credit": "Rather gives examples using biunimodular vectors. Bruzda and Życzkowski construct two-unitary complex Hadamard matrices. Gross and Goedicke treat doubly perfect sequences. Hontarenko and Życzkowski supply the exact real tensor. Pandya compares local invariants. The later preparation studies examine restricted couplings and circuits.",
+        "revision": "5576b189bff77aa1343d5172a38d4209272a0595",
+        "sha256": "0e3c9fc194aa6ad5a46449a4ecaa28504852a76291a16a78779d92d4729beb73"
+      },
+      "state": "ready",
+      "target_digest": "1f11f490ad0bb80f3d95f87802fa72c0781ddcfbb66fad4864865553d3ed6a6a"
     }
   }
 }

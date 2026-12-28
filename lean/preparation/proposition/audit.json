@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "All unlisted inputs are zero, and output positions that are zero would fail the required positive modulus. The frozen data include both two-entry rows and four-entry rows.",
+      "clause": "input",
+      "conclusion": "Every transformed coordinate of the normalized state has modulus one thirty-six. After rescaling by twelve this is equivalently nine times its squared modulus equal to one.",
+      "definitions": "The input uses the 96 signed entries equal to twelve times the normalized state's amplitudes. The finite sum multiplies the four local matrix entries at each input tuple.",
+      "dependencies": "The finite sums and squared complex norm are library operations. Known flat constructions have no assumed identification with this tensor.",
+      "hypotheses": "The four matrices have orthonormal columns under complex conjugation. Since each is square, this is exactly unitarity.",
+      "nonvacuity": "The listed nonzero coefficients form an actual nonzero unit state after rescaling. Exact arithmetic checks each of its three balanced Gram identities, and the original support is not flat in the displayed basis.",
+      "quantifiers": "There exist four independent six by six complex matrices. After choosing them, every tuple of four output basis indices must meet the condition.",
+      "scope_and_credit": "The selected paper credits Hontarenko and Zyczkowski for both this input and its specific orbit question. Other authors' flat tensors serve as related results.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity map on each party is allowed. Restricting all choices to be real or identical would remove allowed transformations.",
+      "clause": "local",
+      "conclusion": "These choices produce exactly tensors in this one tensor's local-unitary orbit, subject to the remaining flatness clause.",
+      "definitions": "Each matrix acts on its own six-level factor, and the resulting tensor is formed by four matrix coefficients multiplied inside the sum.",
+      "dependencies": "The target uses the usual product action with input column and output row indices. No additional equivalence between distinct AME states is assumed.",
+      "hypotheses": "Conjugating the first matrix entry in each inner product gives orthonormal columns; a square matrix with that property is unitary.",
+      "nonvacuity": "Identity and ordinary two-level rotations are examples of local unitaries. The orbit exists before imposing the uniform-modulus condition.",
+      "quantifiers": "There are four independently quantified complex matrices, one for each distinct party. They act on the same chosen tensor.",
+      "scope_and_credit": "The orbit is that of the source's Hontarenko and Zyczkowski tensor, with parties in their Table 2 order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every output coordinate is covered by one choice of gates, including coordinates which were zero in the original basis.",
+      "clause": "existence",
+      "conclusion": "The fixed orbit contains a witness representative with the required modulus. The existence of an unrelated flat state cannot provide these gates.",
+      "definitions": "Existential witnesses are explicit complex matrices whose product action is applied to the same fixed state.",
+      "dependencies": "Earlier flat existence constructions and papers on preparation do not give the required comparison gates for this input.",
+      "hypotheses": "Every witness must be unitary on its own six-dimensional factor and act without joining two different parties.",
+      "nonvacuity": "The given input is a normalized AME state and flat AME states exist in the same dimensions. The remaining witness issue is the orbit restriction.",
+      "quantifiers": "The four gates are existential and must be chosen once before the universal test over every output coordinate.",
+      "scope_and_credit": "The existential question is the open question on printed page 21. Related AME existence results have their separate citations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero modulus violates the equality. Complex phases and all choices of output index are retained without setting distinct coefficients equal.",
+      "clause": "flat",
+      "conclusion": "For arbitrary complex z the target's equation nine times the squared modulus of z equals one if and only if the modulus of z divided by twelve is one thirty-six.",
+      "definitions": "Flat means that each normalized complex coefficient has modulus one thirty-six. This is a constraint on absolute values and permits phases to vary.",
+      "dependencies": "The checked scaling identity uses the library complex norm and its square. The AME property is preserved by local unitaries.",
+      "hypotheses": "The computed tensor uses twelve times the normalized input. Each local unitary preserves the total norm and balanced-cut entanglement.",
+      "nonvacuity": "There are 1296 entries and the squared stated normalized modulus is one over 1296. Thus equal modulus is consistent with total squared norm one.",
+      "quantifiers": "All four output indices independently take six values. Thus the same condition applies at all 1296 product positions.",
+      "scope_and_credit": "The selected paper states the flat-representative question. The known examples of flat complex states establish only the background existence.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5c69834173839321ee5c248d11f4c58569823938c77428f5c07537ad06d5b504",
+  "repository": "lean4human/L4H-20261228-011729-6222-FlatRepresentativeOfTheHontarenkoZyczkowskiState",
+  "reviewer_operation": "site-review-r5ZtbyaABysZtDyHkii7oKtqsH4EXGjJm0O9iEdzgjM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Together the four clauses cover the exact 96 signed coefficients from Table 2, four independently quantified complex unitary matrices, the finite sum for their product action and the required uniform modulus at all 1296 positions. The division by twelve and the square convert the paper's flatness requirement to the given integer-scaled equality.",
+  "source_digest": "0e3c9fc194aa6ad5a46449a4ecaa28504852a76291a16a78779d92d4729beb73",
+  "target_id": "proposition"
+}
