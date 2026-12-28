@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261228-011729-6222-FlatRepresentativeOfTheHontarenkoZyczkowskiState",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1f11f490ad0bb80f3d95f87802fa72c0781ddcfbb66fad4864865553d3ed6a6a",
+      "source": {
+        "revision": "5576b189bff77aa1343d5172a38d4209272a0595",
+        "path": "README.md",
+        "sha256": "0e3c9fc194aa6ad5a46449a4ecaa28504852a76291a16a78779d92d4729beb73",
+        "authors": [
+          "Mykhailo Hontarenko",
+          "Karol Życzkowski"
+        ],
+        "locator": "Section 8, page 21, final paragraph on that page, question on the specific local unitary class",
+        "prior_credit": "Rather gives examples using biunimodular vectors. Bruzda and Życzkowski construct two-unitary complex Hadamard matrices. Gross and Goedicke treat doubly perfect sequences. Hontarenko and Życzkowski supply the exact real tensor. Pandya compares local invariants. The later preparation studies examine restricted couplings and circuits."
+      },
+      "reading": {
+        "en": {
+          "statement": "Can the real four-party state $\\psi_{96}$ of Hontarenko and Życzkowski be made flat by local unitaries? More precisely, do there exist $A,B,C,D\\in U(6)$ such that all $1296$ coefficients of $(A\\otimes B\\otimes C\\otimes D)\\psi_{96}$ in the standard product basis have modulus $1/36$?",
+          "title": "Can local bases make the four-dice state of Hontarenko and Życzkowski flat?",
+          "value": "This asks whether four independent observers can obtain a uniform joint distribution by choosing local bases for a specific entangled state."
+        },
+        "zh": {
+          "statement": "Hontarenko 和 Życzkowski 的四方实态 $\\psi_{96}$ 能否通过局部酉变换成为等模态？具体而言，是否存在 $A,B,C,D\\in U(6)$，使 $(A\\otimes B\\otimes C\\otimes D)\\psi_{96}$ 在标准乘积基下的全部 $1296$ 个系数的模均为 $1/36$？",
+          "title": "局部选基能否使 Hontarenko 和 Życzkowski 的四骰子态等模",
+          "value": "对这个指定的纠缠态，四位观察者能否各自选取局部测量基，使全部联合结果等概率出现？"
+        }
+      }
+    }
+  }
 }
